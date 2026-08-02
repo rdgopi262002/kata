@@ -6,9 +6,10 @@ import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import lombok.Getter;
 import lombok.Setter;
-import org.hibernate.validator.constraints.UUID;
+
 
 import java.math.BigDecimal;
+import java.util.UUID;
 
 @Entity @Getter @Setter
 public class Account {
